@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+*.tsbuildinfo
+
+# Env & Local Storage
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+storage_data/
+backend/storage_data/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
